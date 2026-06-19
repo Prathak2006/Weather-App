@@ -1,16 +1,76 @@
-# React + Vite
+#  Weather App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive weather application built with React, Vite, and Material UI that fetches real-time weather data from a Weather API.
 
-Currently, two official plugins are available:
+##  Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Search weather by city name
+- Real-time temperature updates
+- Displays:
+  - Current Temperature
+  - Min Temperature
+  - Max Temperature
+  - Humidity
+  - Weather Description
+  - Feels Like Temperature
+- Dynamic weather cards
+- Clean and responsive UI
+- API-based weather data fetching
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- JavaScript
+- Material UI (MUI)
+- Weather API
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Clone the repository:
+
+```bash
+git clone https://github.com/Prathak2006/weather-App.git
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
+
+```bash
+npm run dev
+```
+
+##  API Setup
+
+This project uses the OpenWeather API.
+
+1. Create a free account at https://openweathermap.org
+2. Generate your API key from the OpenWeather dashboard.
+3. Create a `.env` file in the project root.
+4. Add your API key:
+
+```env
+VITE_WEATHER_API_KEY=your_api_key_here
+```
+
+5. Restart the development server.
+
+```bash
+npm run dev
+```
+
+
+## Disclaimer
+
+Weather information is provided by a third-party API and may not always be completely accurate. Actual weather conditions may vary.
+
+##  Author
+
+Prathak Soni
+
+GitHub: https://github.com/Prathak2006
